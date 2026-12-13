@@ -8,9 +8,9 @@ Writes a single line (1-199 chars) to $MAKEFUN_OUTPUT_DIR/entry.txt
 import os
 
 LINE = (
-    "\u2605\u2606\u2606\u2606\u2606 One star. My player keeps respawning into "
-    "the same spike pit, then blames the controller \u2014 I have died 47 times "
-    "for his ego."
+    "\u2605\u2606\u2606\u2606\u2606 One star. My hero respawns into the same "
+    "spike pit, dies, and blames the controller \u2014 47 deaths, zero "
+    "lessons, and somehow it's MY fault."
 )
 
 

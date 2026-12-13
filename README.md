@@ -6,9 +6,9 @@
 
 A video game character's Yelp-style review of the player who controls them — one line, star-rating energy, one concrete bad habit, one joke.
 
-> ★☆☆☆☆ One star. My player keeps respawning into the same spike pit, then blames the controller — I have died 47 times for his ego.
+> ★☆☆☆☆ One star. My hero respawns into the same spike pit, dies, and blames the controller — 47 deaths, zero lessons, and somehow it's MY fault.
 
-**Character count:** 130 (limit: 1–199, single line)
+**Character count:** 143 (limit: 1–199, single line)
 
 ## How it works
 
